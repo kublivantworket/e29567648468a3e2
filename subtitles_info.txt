@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Dragon Ball Super Ep.80 BD 1080p x265 10bit Multi Audio ESubs
+
+Language: eng
+Title: Songs & Signs (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/1868d652edae02df_eng_0.ass
+Filename: 1868d652edae02df_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Closed Captions (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/74f2fbea3dd9215a_eng_1.ass
+Filename: 74f2fbea3dd9215a_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Crunchyroll (RH)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/04a31f986058098a_eng_2.ass
+Filename: 04a31f986058098a_eng_2.ass
+
+--------------------------------------------------------------------------------
+
